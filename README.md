@@ -1,48 +1,74 @@
-# EX No.4.1. CUT SECTION OF SOLIDS
-## DATE:
+# Experiment 4.1 – Fusion 360
 
 ## AIM
-To create the solid model from given drawing and section the solid model
+To sketch the given drawing with dimensions using Fusion 360 tool.
 
-## REQUIREMENTS: 
-1. Autodesk fusion 360
+## REQUIREMENTS
+1. Autodesk Fusion 360
 2. Windows 10
-3.16 GB of RAM (integrated graphics recommend 1 GB or more)
-4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+3. 16 GB of RAM (integrated graphics recommend 2 GB or more)
+4. 2.5 Mbps or faster download; 500 Kbps or faster upload
 
-## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+## PROCEDURE
 
-![image](https://user-images.githubusercontent.com/113594316/198825274-c6a8d3ee-fb19-4641-b915-8d2e000c40a8.png)
+1. Open a new sketch by clicking **Create Sketch** and picking the **Top Plane**.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+ <img width="258" height="271" alt="01_image11" src="https://github.com/user-attachments/assets/6179a137-cc05-4d7a-8dc7-3e55343a6841" />
 
-![image](https://user-images.githubusercontent.com/113594316/198825282-0d3de4b8-b6d9-446a-ae2a-461955057399.png)
 
-5.	Use inspect feature to measure the dimensions of sketch.
+2. Draw the base outline: make two outer circles with a radius of **R15 mm** spaced **70 mm** apart from their centers, connect their outer edges with tangent lines, and place a **50 mm diameter** circle right at the center.
 
-![image](https://user-images.githubusercontent.com/113594316/198825301-194365b4-69d2-42ad-8545-a68d3ca1f442.png)
+<img width="1098" height="548" alt="02_image13" src="https://github.com/user-attachments/assets/9703906f-4f84-463c-9e8e-3be349677047" />
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198825314-b90f6aba-da26-4f0d-8d61-a03e8ad0d765.png)
+3. Click **Finish Sketch** and select the full base profile.
 
-7.Use extrude option to convert 3D model from sketch
+<img width="140" height="105" alt="03_image7" src="https://github.com/user-attachments/assets/f8bb5005-6663-46c8-960b-74f289ca3493" />
 
-![image](https://user-images.githubusercontent.com/113594316/198825328-205fac21-1322-4d67-894b-6fd92e454e26.png)
 
-8.Use revolve option to convert 2D to 3D.
+4. Use the **Extrude** tool to give the base a thickness of **10 mm**.
 
-![image](https://user-images.githubusercontent.com/113594316/198825337-455049de-f053-48b8-9dd0-ebeb189c0dde.png)
+<img width="125" height="140" alt="04_image8" src="https://github.com/user-attachments/assets/61c96e11-b838-44d8-960f-8f1a296b9a08" />
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198825351-b514a4e7-06af-4ee0-8197-e8267749f8a8.png)
 
-## OUTPUT:
+5. Add two mounting holes to the base plate, each with a **12 mm diameter** and spaced **70 mm apart center-to-center**.
 
-## RESULT:
+<img width="707" height="523" alt="05_image6" src="https://github.com/user-attachments/assets/3f0dbaab-c16d-41b8-a56f-ea186a2de1e6" />
 
-Thus, the cut section for solid model is created.
 
+6. Select the top face of the central circular area to start a new sketch, then extrude the **50 mm diameter** circle upward by **28 mm** using the **Join** operation.
+7. On the top face of this new boss, draw two concentric circles with diameters of **20 mm** and **30 mm**.
+
+8. Use **Extrude Cut** to create a **6 mm deep counterbore** for the **30 mm diameter** circle, then cut the inner **20 mm diameter** hole all the way through.
+
+<img width="202" height="98" alt="06_image5" src="https://github.com/user-attachments/assets/aaf78362-feb6-4f2f-99b4-1468559ffe55" />
+
+<img width="325" height="456" alt="07_image1" src="https://github.com/user-attachments/assets/4e477678-6ddd-4a2d-8e5e-3be59d36452e" />
+
+
+<img width="312" height="175" alt="08_image12" src="https://github.com/user-attachments/assets/164e35e3-a36f-4d8a-9b69-1a119eae6d3e" />
+
+
+
+
+9. Finally, create a horizontal hole with a **6 mm diameter** through the side of the main central boss, positioning its center **12 mm below the top face**.
+    
+<img width="81" height="87" alt="09_image4" src="https://github.com/user-attachments/assets/4286ee82-9a68-496e-befc-60996d52997f" />
+
+<img width="445" height="657" alt="10_image2" src="https://github.com/user-attachments/assets/0d5acd6e-3f36-4927-b2d6-0497503bc664" />
+
+
+## SKETCHES
+
+<img width="435" height="396" alt="11_image10" src="https://github.com/user-attachments/assets/b05fc043-a290-41c7-8ffc-cc600ac7a9a0" />
+
+
+## OUTPUT
+
+<img width="1016" height="720" alt="12_image9" src="https://github.com/user-attachments/assets/089c0415-830a-4675-9fab-960521f6f993" />
+
+<img width="1432" height="380" alt="13_image3" src="https://github.com/user-attachments/assets/fb59268a-1d56-4b9e-ad71-53f2e2dfe625" />
+
+
+## RESULT
+Thus the given sketch is drawn and drafted using the Fusion 360 tool.
